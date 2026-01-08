@@ -5,7 +5,7 @@ const BACKEND_URL = process.env.BACKEND_URL || 'http://localhost:5004/api';
 
 export async function GET(
   request: NextRequest,
-  { params }: { params: Promise<{ quizId: string; order: number }> }
+  { params }: { params: Promise<{ quizId: string; order: string }> }
 ) {
   try {
     const { quizId, order } = await params;
